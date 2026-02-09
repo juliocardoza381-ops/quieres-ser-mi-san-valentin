@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Vasti 💖</title>
+
+<style>
+body {
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+img {
+    width: 280px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px pink;
+    animation: latido 2s infinite;
+}
+
+@keyframes latido {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+h1 {
+    margin-top: 20px;
+    font-size: 32px;
+}
+
+.texto {
+    font-size: 20px;
+    margin: 20px;
+    animation: aparecer 3s;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+button {
+    background: #ff4d6d;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: #ff1e4d;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>💖 Para mi Vasti hermosa 💖</h1>
+
+    <!-- TU IMAGEN -->
+    <img src="images.jpg" alt="Nosotros">
+
+    <div class="texto">
+        Desde que llegaste a mi vida  
+        todo es más bonito,  
+        más intenso  
+        y más feliz contigo ❤️🔥  
+
+        <br><br>
+
+        No hay errores contigo,  
+        solo amor infinito 💞
+    </div>
+
+    <h2>¿Quieres ser mi San Valentín? 💌🌹</h2>
+
+    <button onclick="alert('Te amo mucho Vasti 💖 Siempre contigo ❤️')">
+        Acepto 💕
+    </button>
+
+</div>
+
+<!-- MÚSICA -->
+<audio autoplay loop>
+    <source src="nuestra_cancion.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
